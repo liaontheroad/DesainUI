@@ -1,0 +1,41 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+}
+
+.navbar-gradient {
+    background: linear-gradient(90deg, #001f3f 0%, #007bff 100%);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, #052c65 0%, #0d6efd 100%);
+    padding: 120px 0;
+    color: white;
+    border-bottom-left-radius: 50% 30px;
+    border-bottom-right-radius: 50% 30px;
+}
+
+.content-white { 
+    padding: 100px 0; 
+    background-color: #ffffff;
+}
+
+h2.fw-bold {
+    color: #052c65;
+    margin-bottom: 20px;
+}
+.btn-gradient {
+    background: linear-gradient(45deg, #0056b3, #00d2ff);
+    color: white; 
+    border: none; 
+    padding: 12px 30px; 
+    border-radius: 50px; 
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-gradient:hover {
+    filter: brightness(1.1);
+    transform: scale(1.05);
+}
